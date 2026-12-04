@@ -64,7 +64,7 @@ Projeto de análise de dados desenvolvido em Excel com foco na criação de um d
 - Explorar a relação entre descontos e margem de lucro
 
 ## Dashboard Preview
-![Global Superstore Dashboard](images/dashboard-global-superstore.png)
+![Global Superstore Dashboard](images/dashboard.png)
 
 ## Main KPIs
 - Vendas Líquidas: $11,82M
