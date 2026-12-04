@@ -51,3 +51,42 @@ This dashboard was developed as an academic group project by three contributors.
 Files
 The Excel workbook, a preview screenshot and a concise analysis report will be added after checking file size, data-sharing rights and team attribution.
 Built for an entry-level data analytics portfolio. The focus is not only on visualization, but also on defensible financial metrics, data-quality caveats and business interpretation.
+
+
+
+## Overview
+Projeto de análise de dados desenvolvido em Excel com foco na criação de um dashboard executivo interativo para análise de desempenho da Global Superstore.
+
+## Objectives
+- Analisar vendas, lucro e margem de lucro
+- Identificar mercados mais rentáveis
+- Avaliar devoluções
+- Explorar a relação entre descontos e margem de lucro
+
+## Dashboard Preview
+![Global Superstore Dashboard](images/dashboard-global-superstore.png)
+
+## Main KPIs
+- Vendas Líquidas: $11,82M
+- Lucro Líquido: $1,35M
+- Margem de Lucro: 11,41%
+- Artigos Vendidos: 166.544
+- Mercado com Maior Margem: Canada (26,62%)
+
+## Key Insights
+- As vendas e o lucro líquido cresceram de 2011 a 2014.
+- O Canadá apresentou a maior margem de lucro.
+- O Office Supplies concentrou o maior volume de quantidade vendida.
+- Mercados como US e LATAM apresentaram taxas relevantes de devolução.
+- Descontos mais altos tendem a reduzir a margem de lucro.
+
+## Tools Used
+- Microsoft Excel
+- Pivot Tables
+- Pivot Charts
+- Slicers
+- KPI Cards
+- Dashboard Design
+
+## Author
+Lucas Dias
